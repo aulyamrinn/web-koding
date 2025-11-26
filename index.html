@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Velya — Restaurant</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap (optional, used for grid & components) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Link to external stylesheet (copy the CSS included at the bottom to style.css) -->
+  <link rel="stylesheet" href="coffee-shop.css">
+
+  <!-- AOS for scroll animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR with logo next to brand -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <!-- Put your logo at /assets/logo.png or change the path -->
+      <img src="logo.jpeg" alt="La Velya Logo" class="brand-logo" width="52" height="52">
+      <span class="brand-text">La Velya</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimoni</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero d-flex align-items-center text-white" id="hero">
+  <div class="container" data-aos="fade-up">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h1 class="hero-title">La Velya — Restaurant</h1>
+        <p class="lead hero-sub">Specialty beans • Handcrafted menu • A place to create and connect</p>
+        <div class="mt-4">
+          <a href="#menu" class="btn btn-primary btn-lg me-2">Lihat Menu</a>
+          <a href="#contact" class="btn btn-outline-light btn-lg">Hubungi Kami</a>
+        </div>
+      </div>
+      <div class="col-lg-6 d-none d-lg-block">
+        <div class="hero-card shadow" data-aos="zoom-in">
+          <img src="kebab.jpeg" alt="Golden Brew Cup" class="hero-image">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="row gy-4 align-items-center">
+      <div class="col-md-6">
+        <img src="nasgor.jpeg" alt="beans" class="rounded-3 img-fluid">
+      </div>
+      <div class="col-md-6">
+        <h2>Tentang La Velya</h2>
+        <p class="mb-3">Kami mengolah bahan-bahan segar pilihan dari petani dan pemasok lokal, memadukan teknik memasak modern dan tradisional untuk menghadirkan hidangan dengan cita rasa yang autentik dan berkarakter. La Velya adalah ruang untuk menikmati makanan, berbagi cerita, dan merayakan momen.</p>
+        <ul class="features">
+          <li>Signature dishes dengan cita rasa khas</li>
+          <li>Chef berpengalaman & kelas memasak eksklusif</li>
+          <li>Menu fusion yang diracik khusus untuk pengalaman berbeda</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU (with images) -->
+<section id="menu" class="py-5 bg-soft" data-aos="fade-up">
+  <div class="container">
+    <h2 class="text-center mb-4">Menu Unggulan</h2>
+    <p class="text-center text-muted mb-4">Kreasi unik kami — tetap familiar, tetapi dengan sentuhan berbeda.</p>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <article class="card menu-card h-100" data-aos="flip-left">
+          <img src="beef.jpeg" alt="Beef" class="menu-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Grilled Steak Premium</h5>
+            <p class="card-text">Daging sapi pilihan dengan tingkat kematangan sesuai selera, dipanggang menggunakan bumbu herb butter khas kami. Disajikan dengan saus lada hitam atau mushroom sauce.</p>
+            <p class="price">Rp 85.000</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <article class="card menu-card h-100" data-aos="flip-left" data-aos-delay="100">
+          <img src="kentang.jpeg" alt="Spice Cold Brew" class="menu-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Golden Crispy Potatoes</h5>
+            <p class="card-text">Irisan kentang segar yang digoreng hingga renyah, diberi sentuhan garlic herb seasoning dan butter aromatik. Cocok sebagai side dish atau camilan.</p>
+            <p class="price">Rp 28.000</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <article class="card menu-card h-100" data-aos="flip-left" data-aos-delay="200">
+          <img src="sate.jpeg" alt="Miso Caramel" class="menu-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Sate Daging Signature</h5>
+            <p class="card-text">Potongan daging sapi empuk yang dimarinasi dengan rempah pilihan, dibakar perlahan hingga juicy dengan aroma smoky. Tersedia saus kacang atau kecap pedas manis.</p>
+            <p class="price">Rp 30.000</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Food row -->
+      <div class="col-md-4">
+        <article class="card menu-card h-100" data-aos="flip-left">
+          <img src="bc.jpg" alt="Croissant" class="menu-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Chocolate Croissant</h5>
+            <p class="card-text">Croissant butter dengan infused truffle oil—elevated breakfast comfort.</p>
+            <p class="price">Rp 26.000</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="card menu-card h-100" data-aos="flip-left" data-aos-delay="100">
+          <img src="ri.jpg" alt="Ricotta Toast" class="menu-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Ricotta Toast</h5>
+            <p class="card-text">Sourdough panggang, ricotta, zest lemon, honey drizzle — ringan namun kompleks.</p>
+            <p class="price">Rp 34.000</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="card menu-card h-100" data-aos="flip-left" data-aos-delay="200">
+          <img src="burger.jpeg" alt="Coffee Pudding" class="menu-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Classic Beef Burger</h5>
+            <p class="card-text">Patty daging sapi homemade, juicy dan lembut, dipadukan dengan keju melt, selada segar, caramelized onion, serta saus spesial rumah.</p>
+            <p class="price">Rp 38.000</p>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<div class="menu-header">
+    <h1>La Velya Menu</h1>
+</div>
+
+<!-- ============ IMAGE GRID ============ -->
+<div class="food-images">
+    <img src="fried.jpeg">
+    <img src="ramen.jpeg">
+    <img src="kecap.jpeg">
+</div>
+
+<!-- ============ FRIED RICE ============ -->
+<h2 class="section-title">Fried Rice</h2>
+<div class="menu-section">
+    <div class="menu-grid">
+        <div class="menu-item"><span>Egg Fried Rice</span> <span class="price">19k</span></div>
+        <div class="menu-item"><span>Veg Fried Rice</span> <span class="price">20k</span></div>
+        <div class="menu-item"><span>Mushroom Fried Rice</span> <span class="price">20k</span></div>
+        <div class="menu-item"><span>Chicken Fried Rice</span> <span class="price">25k</span></div>
+        <div class="menu-item"><span>Beef Fried Rice</span> <span class="price">30k</span></div>
+        <div class="menu-item"><span>Mix Fried Rice</span> <span class="price">38k</span></div>
+        <div class="menu-item"><span>Prawns Fried Rice</span> <span class="price">37k</span></div>
+        <div class="menu-item"><span>Spring Roll Fried Rice</span> <span class="price">36k</span></div>
+    </div>
+</div>
+
+<!-- ============ NOODLES ============ -->
+<h2 class="section-title">Noodles</h2>
+<div class="menu-section">
+    <div class="menu-grid">
+        <div class="menu-item"><span>Egg Noodles</span> <span class="price">19k</span></div>
+        <div class="menu-item"><span>Vegetable Noodles</span> <span class="price">22k</span></div>
+        <div class="menu-item"><span>Mushroom Noodles</span> <span class="price">25k</span></div>
+        <div class="menu-item"><span>Chicken Noodles</span> <span class="price">38k</span></div>
+        <div class="menu-item"><span>Beef Noodles</span> <span class="price">50k</span></div>
+        <div class="menu-item"><span>Prawns Noodles</span> <span class="price">48k</span></div>
+        <div class="menu-item"><span>Mix Noodles</span> <span class="price">56k</span></div>
+    </div>
+</div>
+
+<!-- ============ CHINESE CURRY ============ -->
+<h2 class="section-title">Chinese Curry</h2>
+<div class="menu-section">
+    <div class="menu-grid">
+        <div class="menu-item"><span>American Chopsuey</span> <span class="price">21k</span></div>
+        <div class="menu-item"><span>Chicken Manchurian</span> <span class="price">37k</span></div>
+        <div class="menu-item"><span>Ginger Chicken</span> <span class="price">41k</span></div>
+        <div class="menu-item"><span>Garlic Chicken</span> <span class="price">40k</span></div>
+        <div class="menu-item"><span>Chilli Chicken / Dry Fry</span> <span class="price">44k</span></div>
+        <div class="menu-item"><span>Schezwan Chicken</span> <span class="price">47k</span></div>
+        <div class="menu-item"><span>Chicken Lemon Sauce</span> <span class="price">49k</span></div>
+        <div class="menu-item"><span>Chicken Mushroom Pepper</span> <span class="price">48k</span></div>
+        <div class="menu-item"><span>Chicken Cashewnut</span> <span class="price">45k</span></div>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+
+<!-- GALLERY -->
+<section id="gallery" class="py-5" data-aos="fade-up">
+  <div class="container">
+    <h2 class="text-center mb-4">Gallery</h2>
+    <div class="row g-3">
+      <div class="col-sm-6 col-md-4"><img src="cafe.jpeg" alt="gallery" class="rounded-3 w-100"></div>
+      <div class="col-sm-6 col-md-4"><img src="orang.jpeg" alt="gallery" class="rounded-3 w-100"></div>
+      <div class="col-sm-6 col-md-4"><img src="human.jpeg" alt="gallery" class="rounded-3 w-100"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="py-5 bg-soft" data-aos="fade-up">
+  <div class="container">
+    <h2 class="text-center mb-4">Testimoni</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="p-4 rounded-3 shadow-sm bg-card">
+          <p>"Ambiencenya bikin betah, dan steak mereka benar-benar memanjakan lidah."</p>
+          <strong>- Maya</strong>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 rounded-3 shadow-sm bg-card">
+          <p>"Menu unik, cocok buat yang ingin coba sesuatu baru tapi tetap nyaman."</p>
+          <strong>- Budi</strong>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 rounded-3 shadow-sm bg-card">
+          <p>"Tempat terbaik untuk kerja remote — wifi kencang dan kopi mantap."</p>
+          <strong>- Sari</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION + CTA -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-md-6" data-aos="fade-right">
+        <h2>Temukan Kami</h2>
+        <p class="mb-3">Kunjungi gerai utama kami di pusat kota — nyaman untuk ngopi maupun meeting.</p>
+        <p><strong>Email:</strong> hello@lavelya.co</p>
+        <p><strong>Phone:</strong> +62 823 3887 4891</p>
+        <div class="mt-3">
+          <a href="https://wa.me/6282338874891" target="_blank" class="btn btn-success me-2">Order via WhatsApp</a>
+          <a href="#menu" class="btn btn-outline-dark">Lihat Menu</a>
+        </div>
+      </div>
+      <div class="col-md-6" data-aos="fade-left">
+        <div class="ratio ratio-16x9 rounded-3">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.365030516938!2d106.822864!3d-6.214620!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e471c5c001%3A0x49963cf343577b89!2sCoffee%20Shop!5e0!3m2!1sen!2sid!4v1234567890" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4 text-center text-muted bg-dark text-white">
+  <div class="container">
+    <small>&copy; <span id="year"></span> Golden Brew • All rights reserved</small>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ once: true, duration: 700 });
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+ 
+</script>
+</body>
